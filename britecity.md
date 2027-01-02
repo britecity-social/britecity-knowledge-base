@@ -225,7 +225,7 @@ Traditional antivirus looks for threats it already knows. SentinelOne watches ho
 
 ### What happens when SentinelOne detects a threat?
 
-It stops the program and locks its files away. A specialist security company watches the alerts 24/7 and can cut a computer off from the network. It calls our emergency line for its most serious cases, and our engineers work the other alerts in business hours. We contact you and explain what to do. If your computer suddenly has no internet, call (949) 243-7440 from your phone.
+It stops the program and quarantines the file on its own. It does not disconnect your computer from the network on its own. SentinelOne's own security operations center watches 24/7. We purchase it through NinjaOne. Our engineers work the other alerts in business hours. We contact you and explain what to do. If your computer suddenly has no internet, call (949) 243-7440 from your phone.
 
 ### Why is a website I need blocked by Cisco Umbrella?
 
